@@ -57,12 +57,12 @@ By default, after installing Bambu Studio without the networking plugin, you can
 <!-- airos-ci:latest-builds:start -->
 ## Latest builds
 
-Built automatically by air/OS CI from commit `7770ff5` on 2026-11-25 ([all files](https://github.com/airos-works/BambuStudio/releases/tag/latest)).
+Built automatically by air/OS CI from commit `f0711c9` on 2026-12-27 ([all files](https://github.com/airos-works/BambuStudio/releases/tag/latest)).
 
 | Architecture | Package |
 |---|---|
-| arm64 | [bambustudio-2.9.2.62.airos1-1-arm64.hpkg](https://github.com/airos-works/BambuStudio/releases/download/latest/bambustudio-2.9.2.62.airos1-1-arm64.hpkg) |
-| x86_64 | [bambustudio-2.9.2.62.airos1-1-x86_64.hpkg](https://github.com/airos-works/BambuStudio/releases/download/latest/bambustudio-2.9.2.62.airos1-1-x86_64.hpkg) |
+| arm64 | [bambustudio-2.9.2.65.airos1-1-arm64.hpkg](https://github.com/airos-works/BambuStudio/releases/download/latest/bambustudio-2.9.2.65.airos1-1-arm64.hpkg) |
+| x86_64 | [bambustudio-2.9.2.65.airos1-1-x86_64.hpkg](https://github.com/airos-works/BambuStudio/releases/download/latest/bambustudio-2.9.2.65.airos1-1-x86_64.hpkg) |
 
-Install with `pkgman install <file>`, or copy the file into `/boot/system/packages`. Haiku SDK: x86_64 hrev60207-2958-g7b970c6373, arm64 hrev60207-2963-g54a098c6dc.
+Install with `pkgman install <file>`. Haiku SDK: x86_64 hrev60207-5073-gfbed182ba7, arm64 hrev60207-5073-gfbed182ba7.
 <!-- airos-ci:latest-builds:end -->
